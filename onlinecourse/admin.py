@@ -22,7 +22,7 @@ class CourseAdmin(admin.ModelAdmin):
 
 class QuestionAdmin(admin.ModelAdmin):
         inlines = [ChoiceInline]
-        list_display = ['content']
+        list_display = ['content', 'question_text']
 
 class LessonAdmin(admin.ModelAdmin):
         list_display = ['title']
